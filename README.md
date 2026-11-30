@@ -19,5 +19,5 @@ My online shop system, built with HTML, CSS, PHP, MySQL, and Bootstrap 5.
 5. Import the Database
   - Navigate to **http://localhost/phpmyadmin** in your browser
   - Create a new database named shop_db (Collation: utf8mb4_general_ci)
-  - Select shop_db, go to the Import tab, and upload my shop_db.sql file.
+  - Select shop_db, go to the Import tab, and upload my shop_db file.
 6. Run http://localhost/OnlineShopSystem/ and enjoy my project!
