@@ -14,9 +14,10 @@ My online shop system, built with HTML, CSS, PHP, MySQL, and Bootstrap 5.
 # Installation & Setup
 1. Clone or Download the Repository
 2. Place the project folder inside your XAMPP htdocs directory **(C:\xampp\htdocs\OnlineShopSystem)**
-3. Open the XAMPP Control Panel and start both Apache and MySQL
-4. Import the Database
+3. Extract 4 zip files into the same folder
+4. Open the XAMPP Control Panel and start both Apache and MySQL
+5. Import the Database
   - Navigate to **http://localhost/phpmyadmin** in your browser
   - Create a new database named shop_db (Collation: utf8mb4_general_ci)
   - Select shop_db, go to the Import tab, and upload my shop_db.sql file.
-5. Run http://localhost/OnlineShopSystem/ and enjoy my project!
+6. Run http://localhost/OnlineShopSystem/ and enjoy my project!
