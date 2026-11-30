@@ -3,7 +3,7 @@ My online shop system, built with HTML, CSS, PHP, MySQL, and Bootstrap 5.
 
 **Note: This project contains AI-generated banner images and Thai language.**
 
-**Note 2: This project was created as part of my programming learning journey and my portfolio too.**
+**Note 2: This project was created as part of my programming learning journey and my portfolio.**
 
 # Features
 * Product Catalog & Detailed View
@@ -13,7 +13,7 @@ My online shop system, built with HTML, CSS, PHP, MySQL, and Bootstrap 5.
 
 # Installation & Setup
 1. Clone or Download the Repository
-2. Place the project folder inside your XAMPP htdocs directory **(C:\xampp\htdocs\OnlineShopSystem)**
+2. Place the project folder inside your XAMPP htdocs directory **(C:\xampp\htdocs\YourFolderName)**
 3. Extract 4 zip files into the same folder
 4. Open the XAMPP Control Panel and start both Apache and MySQL
 5. Import the Database
